@@ -74,7 +74,7 @@ swapIcon.addEventListener("click", () => {
     let tempCode = fromCurr.value;
     fromCurr.value = toCurr.value;
     toCurr.value = tempCode;
-    
+
     updateFlag(fromCurr);
     updateFlag(toCurr);
     updateExchgRate();
