@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Currency Converter</title>
+</head>
+
+<body>
+    <!-- 3D Crypto Background -->
+    <div id="particles-bg"></div>
+    <div class="main-wrapper">
+        <div class="container">
+        <div class="header">
+            <h2>Currency Converter</h2>
+            <p>Real-time exchange rates</p>
+        </div>
+        <form>
+            <div class="amount">
+                <p>Enter Amount</p>
+                <div class="input-wrapper">
+                    <input type="text" value="1">
+                </div>
+            </div>
+            <div class="dropdown">
+                <div class="from">
+                    <p>From</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/US/flat/64.png" alt="Country Flag">
+                        <select name="from">
+
+                        </select>
+                    </div>
+                </div>
+                <div class="swap-icon">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </div>
+                <div class="to">
+                    <p>To</p>
+                    <div class="select-container">
+                        <img src="https://flagsapi.com/IN/flat/64.png" alt="Country Flag">
+                        <select name="to">
+
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div class="msg">
+                Getting exchange rate...
+            </div>
+            <button>Get Exchange Rate</button>
+        </form>
+    </div>
+    </div>
+    <script src="codes.js"></script>
+    <script src="App.js"></script>
+
+    <!-- 3D Floating Crypto Background Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+    <script>
+        tsParticles.load("particles-bg", {
+            fullScreen: { 
+                enable: true,
+                zIndex: -1 
+            },
+            background: {
+                color: "#020617", // Matches our dark slate theme
+            },
+            particles: {
+                number: {
+                    value: 20,
+                    density: {
+                        enable: true,
+                        area: 800
+                    }
+                },
+                shape: {
+                    type: "image",
+                    options: {
+                        image: [
+                            { src: "https://cryptologos.cc/logos/bitcoin-btc-logo.png", width: 100, height: 100 },
+                            { src: "https://cryptologos.cc/logos/ethereum-eth-logo.png", width: 100, height: 100 },
+                            { src: "https://cryptologos.cc/logos/tether-usdt-logo.png", width: 100, height: 100 },
+                            { src: "https://cryptologos.cc/logos/bnb-bnb-logo.png", width: 100, height: 100 },
+                            { src: "https://cryptologos.cc/logos/solana-sol-logo.png", width: 100, height: 100 }
+                        ]
+                    }
+                },
+                opacity: {
+                    value: 0.9,
+                    random: false,
+                    animation: {
+                        enable: true,
+                        speed: 0.5,
+                        minimumValue: 0.5,
+                        sync: false
+                    }
+                },
+                size: {
+                    value: { min: 25, max: 55 },
+                    random: true
+                },
+                move: {
+                    enable: true,
+                    speed: 2,
+                    direction: "none",
+                    random: true,
+                    straight: false,
+                    outModes: {
+                        default: "out" // Float infinitely across the screen
+                    }
+                },
+                rotate: {
+                    value: { min: 0, max: 360 },
+                    direction: "random",
+                    animation: {
+                        enable: true,
+                        speed: 5,
+                        sync: false
+                    }
+                },
+                roll: {
+                    darken: {
+                        enable: true,
+                        value: 20
+                    },
+                    enable: true,
+                    speed: { min: 5, max: 15 }
+                },
+                wobble: {
+                    distance: 20,
+                    enable: true,
+                    speed: { min: -5, max: 5 }
+                }
+            },
+            interactivity: {
+                detectsOn: "canvas",
+                events: {
+                    onHover: {
+                        enable: true,
+                        mode: "repulse"
+                    },
+                    onClick: {
+                        enable: true,
+                        mode: "push"
+                    },
+                    resize: true
+                },
+                modes: {
+                    repulse: {
+                        distance: 150,
+                        duration: 0.4
+                    },
+                    push: {
+                        quantity: 2
+                    }
+                }
+            },
+            retina_detect: true
+        });
+    </script>
+</body>
+
+</html>
